@@ -8,7 +8,7 @@ const socials = [
 
 export default function Footer() {
   return (
-    <footer className="flex items-center justify-between border-t border-gray-200 px-4 py-4 text-[10px]">
+    <footer className="flex items-center justify-between border-t border-gray-200 px-4 py-4 text-[10px] md:border-t-0">
       <nav className="flex gap-3">
         {socials.map((s) => (
           <Link
@@ -16,13 +16,13 @@ export default function Footer() {
             href={s.href}
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:underline"
+            className="hover:underline text-[.625rem] md:text-[1rem]"
           >
             {s.label}
           </Link>
         ))}
       </nav>
-      <span>@motifyra</span>
+      <span className='text-[.625rem] md:text-[1rem]'>@motifyra</span>
     </footer>
   );
 }

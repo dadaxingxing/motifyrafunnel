@@ -18,5 +18,5 @@ export default function Clock() {
     return () => clearInterval(id);
   }, []);
 
-  return <span>{time ? `${time} Los Angeles` : ""}</span>;
+  return <span className="text-[.625rem] md:text-[1rem]">{time ? `${time} Los Angeles` : ""}</span>;
 }
