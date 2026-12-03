@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: "Motifyra | Creative Partner for Software Startups",
@@ -15,6 +16,7 @@ export default function RootLayout({
         <link rel="stylesheet" href="https://use.typekit.net/gyk4cgc.css" />
       </head>
       <body className="min-h-dvh antialiased">{children}</body>
+      <Analytics />
     </html>
   );
 }
