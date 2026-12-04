@@ -65,9 +65,9 @@ export default async function CaseStudyPage({ params }: PageProps) {
             </section>
           ))}
 
-          <section className="flex flex-col gap-4">
-            <h2 className={headingClass}>What the founder say</h2>
-            {study.founderVideo ? (
+          {study.founderVideo && (
+            <section className="flex flex-col gap-4">
+              <h2 className={headingClass}>What the founder say</h2>
               <video
                 src={study.founderVideo}
                 poster={study.founderPoster}
@@ -76,15 +76,16 @@ export default async function CaseStudyPage({ params }: PageProps) {
                 preload="metadata"
                 className="aspect-[3/4] w-full rounded-xl bg-gray-200 object-cover md:aspect-[2.3/1]"
               />
-            ) : (
-              <div className="aspect-[3/4] w-full rounded-xl bg-gray-200 md:aspect-[2.3/1]" />
-            )}
-          </section>
+            </section>
+          )}
 
           <div className="flex justify-center pt-4">
             <Button href="https://cal.com/joeyzhu/30min">Book a Call</Button>
           </div>
         </article>
+
+
+
       </main>
 
       <Footer />

@@ -20,8 +20,8 @@ export default function CaseStudiesPage() {
       {/* md+: line under the header. The header's own border is removed on desktop. */}
       <div aria-hidden className="hidden h-px bg-gray-200 md:block" />
 
-      <main className="flex flex-1 flex-col items-center gap-12 px-4 pt-4 pb-12 text-center md:grid md:grid-cols-[14.5%_1fr_14.5%] md:items-start md:gap-0 md:px-0 md:pt-0 md:pb-16">
-        <div className="self-start md:col-start-1 md:row-start-1 md:mt-8 md:pl-[2.8vw]">
+      <main className="flex flex-1 flex-col gap-12 px-6 pt-4 pb-12 text-left md:grid md:grid-cols-[14.5%_1fr_14.5%] md:gap-0 md:px-0 md:pt-0 md:pb-16">
+        <div className="md:col-start-1 md:row-start-1 md:mt-8 md:pl-[2.8vw]">
           <BackButton href="/" />
         </div>
 

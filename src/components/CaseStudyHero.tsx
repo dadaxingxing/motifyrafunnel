@@ -46,7 +46,7 @@ export default function CaseStudyHero({ src, poster, profileHref }: CaseStudyHer
       </div>
 
       <div className="flex gap-2">
-        <Button href={profileHref} variant="secondary">
+        <Button href={profileHref} variant="secondary" newTab>
           View Profile
         </Button>
         <button
