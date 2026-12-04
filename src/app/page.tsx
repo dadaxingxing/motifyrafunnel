@@ -8,8 +8,8 @@ export default function HomePage() {
     // md+: exactly one screen tall, no scrolling. overflow-hidden clips the wide horizontal lines.
     <div className="relative flex min-h-dvh flex-col md:h-dvh md:overflow-hidden">
       {/* md+: full-height vertical lines, from the top of the header to the bottom of the footer */}
-      <div aria-hidden className="pointer-events-none absolute inset-y-0 left-[31.25%] hidden w-px bg-gray-200 md:block" />
-      <div aria-hidden className="pointer-events-none absolute inset-y-0 right-[31.25%] hidden w-px bg-gray-200 md:block" />
+      <div aria-hidden className="line-in pointer-events-none absolute inset-y-0 left-[31.25%] hidden w-px bg-gray-200 md:block" style={{ animationDelay: "200ms" }} />
+      <div aria-hidden className="line-in pointer-events-none absolute inset-y-0 right-[31.25%] hidden w-px bg-gray-200 md:block" style={{ animationDelay: "200ms" }} />
 
       <Header />
 
@@ -17,20 +17,25 @@ export default function HomePage() {
         {/* md+: the section is centered at 37.5% width, so its edges sit at 31.25% and 68.75% */}
         <section className="relative flex flex-col items-center gap-[1rem] md:w-[37.5%] md:gap-[1.2vw] md:py-[4vh]">
           {/* Desktop horizontal lines above and below the heading block */}
-          <div aria-hidden className="pointer-events-none absolute left-[-50vw] right-[-50vw] top-0 hidden h-px bg-gray-200 md:block" />
-          <div aria-hidden className="pointer-events-none absolute left-[-50vw] right-[-50vw] bottom-0 hidden h-px bg-gray-200 md:block" />
+          <div aria-hidden className="line-in pointer-events-none absolute left-[-50vw] right-[-50vw] top-0 hidden h-px bg-gray-200 md:block" style={{ animationDelay: "200ms" }} />
+          <div aria-hidden className="line-in pointer-events-none absolute left-[-50vw] right-[-50vw] bottom-0 hidden h-px bg-gray-200 md:block" style={{ animationDelay: "200ms" }} />
 
-          {/* Each line is nowrap so the breaks never move. On desktop the size is in vw, capped by vh so it always fits. */}
-          <h1 className="text-[2rem] font-medium leading-[1.1] tracking-tight md:text-[min(3.5vw,6.5vh)]">
+          <h1
+            className="fade-up text-[2rem] font-medium leading-[1.1] tracking-tight md:text-[min(3.5vw,6.5vh)]"
+            style={{ animationDelay: "0ms" }}
+          >
             <span className="block whitespace-nowrap">Creative Partner for</span>
             <span className="block whitespace-nowrap font-normal italic">Software Startups.</span>
           </h1>
 
-          <p className="text-xs whitespace-nowrap md:text-[min(1.1vw,1rem)]">
+          <p
+            className="fade-up whitespace-nowrap text-xs md:text-[min(1.1vw,1rem)]"
+            style={{ animationDelay: "150ms" }}
+          >
             Launch and demo video that actually converts
           </p>
 
-          <div className="flex gap-2">
+          <div className="fade-up flex gap-2" style={{ animationDelay: "300ms" }}>
             <Button href="/case-studies" variant="secondary">
               Case Studies
             </Button>
@@ -38,7 +43,9 @@ export default function HomePage() {
           </div>
         </section>
 
-        <TrustedBy />
+        <div className="fade-up" style={{ animationDelay: "450ms" }}>
+          <TrustedBy />
+        </div>
       </main>
 
       <Footer />

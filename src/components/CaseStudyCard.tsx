@@ -7,9 +7,10 @@ import type { CaseStudy } from "@/data/case-studies";
 type CaseStudyCardProps = {
   study: CaseStudy;
   className?: string;
+  delay?: number;
 };
 
-export default function CaseStudyCard({ study, className = "" }: CaseStudyCardProps) {
+export default function CaseStudyCard({ study, className = "", delay = 0 }: CaseStudyCardProps) {
   const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
@@ -25,7 +26,8 @@ export default function CaseStudyCard({ study, className = "" }: CaseStudyCardPr
     <Link
       href={`/case-studies/${study.slug}`}
       aria-label={`View ${study.client} case study`}
-      className={`group block text-left ${className}`}
+      className={`fade-up group block text-left ${className}`}
+      style={{ animationDelay: `${delay}ms` }}
     >
       <div className="relative aspect-video overflow-hidden bg-gray-200">
         <video
