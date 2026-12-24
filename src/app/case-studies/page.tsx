@@ -27,7 +27,7 @@ export default function CaseStudiesPage() {
 
         <section className="flex flex-col items-center gap-4 md:col-start-2 md:row-start-1 md:pt-[18vh]">
           <h1
-            className="fade-up text-[1.7rem] font-medium leading-[1.1] tracking-tight md:text-[clamp(2rem,min(3.5vw,6.5vh),3rem)]"
+            className="text-center fade-up text-[1.7rem] font-medium leading-[1.1] tracking-tight md:text-[clamp(2rem,min(3.5vw,6.5vh),3rem)]"
             style={{ animationDelay: "0ms" }}
           >
             <span className="block whitespace-nowrap">Animation that grabs</span>
@@ -37,7 +37,7 @@ export default function CaseStudiesPage() {
           </h1>
 
           <p
-            className="fade-up max-w-[15rem] text-xs md:max-w-none md:text-base"
+            className="fade-up mx-auto max-w-[85vw] text-center text-xs md:max-w-none md:text-base"
             style={{ animationDelay: "150ms" }}
           >
             Designed to get lean software teams more waitlist, demos, users
